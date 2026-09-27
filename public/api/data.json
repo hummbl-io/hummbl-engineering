@@ -1,0 +1,143 @@
+{
+  "title": "HUMMBL Engineering Monorepo",
+  "subdomain": "engineering.hummbl.dev",
+  "version": "1.0.0",
+  "disciplines": [
+    {
+      "id": "ml-eng",
+      "name": "Machine-Learning Engineering",
+      "focus": "Model fine-tuning, quantization (AWQ/GPTQ), contrastive representation learning, and evaluation harnesses.",
+      "standards": [
+        "Zero unchecked regressions",
+        "Benchmark against golden test sets",
+        "Reproducible seeds & artifacts"
+      ],
+      "icon": "\ud83e\udde0"
+    },
+    {
+      "id": "prompt-eng",
+      "name": "Prompt Engineering & Evaluation",
+      "focus": "System prompt design, few-shot conditioning, chain-of-thought routing, and negative prompt boundary tests.",
+      "standards": [
+        "Structured output schemas (JSON/Pydantic)",
+        "Strict token budget bounds",
+        "Deterministic temperature"
+      ],
+      "icon": "\ud83d\udcac"
+    },
+    {
+      "id": "mlops",
+      "name": "MLOps & Autonomous Operations",
+      "focus": "Continuous model integration, drift detection, automated canary deployments, and circuit-breaker telemetry.",
+      "standards": [
+        "Automated rollback triggers",
+        "P99 latency bounds <50ms",
+        "Durable event telemetry"
+      ],
+      "icon": "\ud83d\udd04"
+    },
+    {
+      "id": "data-eng",
+      "name": "Data Engineering & Provenance",
+      "focus": "Synthetic dataset generation, cryptographic provenance logging, deduplication, and schema validation.",
+      "standards": [
+        "Zero PII in production corpora",
+        "SHA-256 data manifest verification",
+        "Idempotent pipelines"
+      ],
+      "icon": "\ud83d\udcca"
+    },
+    {
+      "id": "safety-align",
+      "name": "Safety & Alignment Engineering",
+      "focus": "Mechanical kill-switches, constitutional guardrails, red-teaming harnesses, and Crab Protocol state bounds.",
+      "standards": [
+        "Mechanical stop bypass impossible",
+        "Audit trail non-repudiation",
+        "Boundary fuzzing pass rate 100%"
+      ],
+      "icon": "\ud83d\udee1\ufe0f"
+    },
+    {
+      "id": "hardware-accel",
+      "name": "Hardware & Accelerator Engineering",
+      "focus": "CUDA/TensorRT kernel optimization, unified memory allocation, Jetson edge orchestration, and VRAM budgeting.",
+      "standards": [
+        "Zero OOM fault tolerance",
+        "Thermal headroom management",
+        "Deterministic memory ceilings"
+      ],
+      "icon": "\u26a1"
+    },
+    {
+      "id": "edge-embedded",
+      "name": "Edge & Embedded Engineering",
+      "focus": "Local-first execution, offline resilience, low-power inference, and multi-node Tailscale mesh sync.",
+      "standards": [
+        "Zero cloud runtime dependency floor",
+        "Fast cold boot <1s",
+        "Ephemeral scratch cleanup"
+      ],
+      "icon": "\ud83d\udce1"
+    },
+    {
+      "id": "sec-ethics",
+      "name": "Security, Ethics & Policy",
+      "focus": "T0-T4 authorization taxonomy, ISO 42001 & SOC 2 crosswalks, credential hygiene, and audit triangulation.",
+      "standards": [
+        "Zero secrets in git history",
+        "GPG signed commits required",
+        "Formal authorization manifests"
+      ],
+      "icon": "\ud83d\udd10"
+    },
+    {
+      "id": "research-tooling",
+      "name": "Research & Tooling Engineering",
+      "focus": "Cognitive Ledger Protocol (CLP), stdlib-only validation tooling, and autonomous experimentation loops.",
+      "standards": [
+        "Stdlib-first implementation bias",
+        "Comprehensive unit test suites",
+        "Clear ADR documentation"
+      ],
+      "icon": "\ud83d\udd2c"
+    },
+    {
+      "id": "cloud-product",
+      "name": "Cloud & Product Engineering",
+      "focus": "Cloudflare Pages/Workers zero-dependency SPAs, D1 SQLite ledgers, global anycast edge routing, and PWA manifests.",
+      "standards": [
+        "Zero third-party CDN scripts",
+        "Strict CSP headers",
+        "Lighthouse Performance >95"
+      ],
+      "icon": "\u2601\ufe0f"
+    }
+  ],
+  "standards": [
+    {
+      "code": "ENG-STD-01",
+      "title": "Zero-Dependency Client Architecture",
+      "level": "Mandatory",
+      "description": "All public edge surfaces must compile to vanilla HTML5, CSS3, and ES6+ JavaScript with zero external CDN scripts or tracking pixels."
+    },
+    {
+      "code": "ENG-STD-02",
+      "title": "Machine-Readable JSON CDN Endpoints",
+      "level": "Mandatory",
+      "description": "Every deployed web surface must expose structured machine-readable JSON endpoints at /api/*.json for autonomous agent consumption."
+    },
+    {
+      "code": "ENG-STD-03",
+      "title": "Signed Git Commit & Attribution Protocol",
+      "level": "Mandatory",
+      "description": "All git commits must carry explicit author and committer identities, Conventional Commits format, and passing pre-commit hooks."
+    },
+    {
+      "code": "ENG-STD-04",
+      "title": "Test Coverage & Automated Verification",
+      "level": "Mandatory",
+      "description": "Every repository must include automated unit tests exercising the build artifacts, JSON schemas, and security headers before deployment."
+    }
+  ]
+}

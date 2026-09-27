@@ -27,3 +27,8 @@ yarn-debug.log
 ## Logs & temp
 *.log
 temp/
+
+# HUMMBL fleet
+_internal/
+_between/
+_external/

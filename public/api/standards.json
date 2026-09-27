@@ -1,0 +1,26 @@
+[
+  {
+    "code": "ENG-STD-01",
+    "title": "Zero-Dependency Client Architecture",
+    "level": "Mandatory",
+    "description": "All public edge surfaces must compile to vanilla HTML5, CSS3, and ES6+ JavaScript with zero external CDN scripts or tracking pixels."
+  },
+  {
+    "code": "ENG-STD-02",
+    "title": "Machine-Readable JSON CDN Endpoints",
+    "level": "Mandatory",
+    "description": "Every deployed web surface must expose structured machine-readable JSON endpoints at /api/*.json for autonomous agent consumption."
+  },
+  {
+    "code": "ENG-STD-03",
+    "title": "Signed Git Commit & Attribution Protocol",
+    "level": "Mandatory",
+    "description": "All git commits must carry explicit author and committer identities, Conventional Commits format, and passing pre-commit hooks."
+  },
+  {
+    "code": "ENG-STD-04",
+    "title": "Test Coverage & Automated Verification",
+    "level": "Mandatory",
+    "description": "Every repository must include automated unit tests exercising the build artifacts, JSON schemas, and security headers before deployment."
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "name": "HUMMBL Engineering",
+  "short_name": "Engineering",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b0f19",
+  "theme_color": "#3b82f6",
+  "description": "HUMMBL engineering monorepo and standards across 10 disciplines at engineering.hummbl.dev"
+}
