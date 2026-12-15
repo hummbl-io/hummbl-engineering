@@ -14,3 +14,7 @@ This repository is a **monorepo** that houses all engineering artifacts for the 
 - Cloud & Product Engineering
 
 Each sub‑directory contains guidelines, templates, and reusable code for its discipline.
+
+## License
+
+Apache License 2.0 — see [LICENSE](LICENSE).
